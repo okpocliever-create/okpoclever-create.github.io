@@ -37,8 +37,9 @@ The public Contact page does not display the inbox email address or link to an e
 
 LATEST PORTFOLIO UPDATE
 - Our Work now includes two embedded landscape MP4 video samples with playback controls.
-- Team profiles include photos for Clever OKpo, Bright Ukpong, God’swill Anietie, and Godswill Udoeka.
-- Godswill Udoeka is listed as Video Production Specialist. Video editing has been removed from Bright Ukpong’s listed role, and video book narration has been removed from God’swill Anietie’s listed role.
+- The public team presentation has been revised to show the Founder/Creative Director and Goodnews Okon only.
+- Previous team-member profile images have been removed from this release.
+- Goodnews Okon is presented as Audio/Video Lead and treasury coordinator, subject to confirmation of his role and payment-account authorisation.
 - The two video files are included in this package.
 - Upload the contents of this folder to the existing GitHub Pages repository, then test both videos on desktop and mobile.
 
