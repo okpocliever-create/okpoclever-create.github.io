@@ -30,3 +30,18 @@ Web3Forms Free is selected. No attachment upload or autoresponder is advertised.
 
 ## Important
 This update edits the supplied ZIP snapshot only. It does not change the live GitHub repository, configure third-party accounts, publish the website, or deploy to the domain.
+
+
+## Team profile update (6 December 2026)
+- The About page now contains individual profiles for Clever Okpo and Goodnews Okon.
+- The founder portrait uses `founder.jpg`.
+- Add Goodnews's approved portrait to the repository root with the exact filename `goodnews.png` before publishing.
+- The legacy `team.html` address redirects visitors to `about.html#team`.
+- Team role wording is descriptive; confirm both people approve their names, photographs and biographies before public release.
+
+## Checks still required before production
+- The Web3Forms access key is still a placeholder in `contact.html`; the enquiry form will not send until a valid key is configured and tested.
+- Sanity is still an unconfigured, read-only scaffold; the Resources page remains a prepared placeholder until the project ID and dataset are configured.
+- Confirm the final domain and correct the sitemap/canonical URLs for that domain and the GitHub Pages project path before launch.
+- Add `goodnews.png`, then run the image/link checks again.
+- Review policy text, prices, timelines, payment arrangements and portfolio permissions before accepting client work.

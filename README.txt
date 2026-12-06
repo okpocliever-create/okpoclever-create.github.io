@@ -1,47 +1,38 @@
-CLEVERBRIGHT STORYWORKS WEBSITE — PUBLIC EMAIL + CONTACT FORM UPDATE
+CLEVERBRIGHT STORYWORKS WEBSITE — RELAUNCH PACKAGE
+Updated: 6 December 2026
 
-Files
-- index.html: Home page
-- services.html: Service list and process
-- portfolio.html: Two 9:16 video trailer placeholders and A+ banner concept placeholders
-- team.html: Team page
-- contact.html: Contact page, visible email address, and enquiry form
-- styles.css: Shared responsive design
-- script.js: Navigation, year, portfolio behavior, and contact-form delivery
-- logo.png: Brand logo
-- okpoclever.jpg: Founder photo used on the team page
+PROJECT CONTENTS
+- Static multi-page website built with HTML, CSS and vanilla JavaScript.
+- index.html is the homepage.
+- about.html contains the studio overview and team profiles.
+- team.html redirects to about.html#team for older links.
+- styles.css contains the shared responsive design system.
+- script.js controls the mobile navigation, footer year and contact form behavior.
+- Portfolio images and MP4 samples are included in this package.
 
-Contact details
-- Public contact email: okpocliever@gmail.com
-- The email address appears on the Contact page and in the website footer as a clickable mailto link.
-- The contact form is configured to send enquiries through Web3Forms without redirecting visitors to their email app.
+TEAM PHOTOGRAPHS
+- The founder profile uses founder.jpg, included in this package.
+- Goodnews Okon's profile expects a file named exactly goodnews.png in this same root folder.
+- Add the approved Goodnews portrait before publishing. Do not rename it or place it in a different folder unless the image path in about.html is also changed.
 
-IMPORTANT: CONNECT THE FORM BEFORE PUBLISHING
-1. Visit https://web3forms.com/ and create an access key for okpocliever@gmail.com. Complete any verification steps.
-2. Open contact.html in a text editor. Find [your Web3Forms access key is already inserted in contact.html] and replace only that text with your actual Web3Forms access key. Keep the surrounding quotation marks.
-3. Save the file. Upload all files from this folder to the root of your existing GitHub Pages repository, replacing the matching files.
-4. Wait for GitHub Pages to publish, then submit a test enquiry through the live Contact page.
-5. Confirm the test message arrives at okpocliever@gmail.com. Check Spam/Junk if needed. Do not announce the form as working until the test arrives.
+CONTACT FORM — NOT YET CONNECTED
+- contact.html currently contains the placeholder YOUR_WEB3FORMS_ACCESS_KEY_HERE.
+- The form will not send enquiries until a valid Web3Forms access key is configured.
+- After configuring it, submit a real test enquiry and confirm it reaches the intended inbox before advertising the form as operational.
+- Do not put private account credentials or passwords in the public repository.
 
-If the placeholder access key remains, the form will not send messages and will show a setup notice. The email address is intentionally public in this version. The access key is designed for use in public website code and does not itself display the recipient email address.
+RESOURCES / SANITY — NOT YET CONFIGURED
+- cms-config.js still contains ADD_SANITY_PROJECT_ID.
+- The Resources page therefore remains a placeholder until the Sanity project and public read-only dataset are configured.
+- Never put a Sanity write token in browser-side JavaScript.
 
-Web3Forms setup documentation: https://docs.web3forms.com/getting-started/installation
+PUBLISHING CHECKLIST
+1. Keep a backup of the current GitHub repository before replacing files.
+2. Add goodnews.png to the repository root.
+3. Confirm the final public domain. sitemap.xml and robots.txt currently use the existing GitHub Pages project URL and must be updated if a custom domain is adopted.
+4. Configure and test the contact form before relying on it.
+5. Review prices, payment instructions, policies, timelines and team profile permissions before launch.
+6. Upload the contents of this folder to the configured GitHub Pages publishing branch and root folder.
+7. Test the homepage, every navigation link, team portraits, mobile layout, portfolio videos and contact form after deployment.
 
-Portfolio note
-- The video and banner spaces are placeholders for concept samples. Label personal/fictional concept work clearly and do not imply a real author commissioned or endorsed it without permission.
-- Check current Amazon KDP A+ Content requirements before producing final client-ready banner assets.
-
-CONTACT FORM BEHAVIOR
-The public Contact page does not display the inbox email address or link to an email app. Enquiries are sent through Web3Forms using the configured access key. After a successful submission, visitors see: "Thank you for contacting us. We will get back to you as soon as we can." Test a real submission after publishing to confirm delivery.
-
-
-LATEST PORTFOLIO UPDATE
-- Our Work now includes two embedded landscape MP4 video samples with playback controls.
-- The public team presentation has been revised to show the Founder/Creative Director and Goodnews Okon only.
-- Previous team-member profile images have been removed from this release.
-- Goodnews Okon is presented as Audio/Video Lead and treasury coordinator, subject to confirmation of his role and payment-account authorisation.
-- The two video files are included in this package.
-- Upload the contents of this folder to the existing GitHub Pages repository, then test both videos on desktop and mobile.
-
-
-Latest portfolio update (2026-10-24): Our Work now features one A+ Content concept project, The Silent Sovereign F-22 Raptor, using the supplied banner and supporting visuals. The founder photo has also been updated. These are presented as personal concept work, not commissioned client work.
+This package does not publish itself and does not change the live GitHub repository. It is a revised local copy for review before deployment.
